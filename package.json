@@ -1,0 +1,54 @@
+{
+  "name": "@agentpulselabs/pulse",
+  "version": "0.1.0",
+  "description": "Portable, contract-enforced build discipline for coding agents (Claude Code, Cursor, Codex, …). A pure phase state machine + pluggable architecture contract + validator + gate runner. Ships the brain; the host provides the model, UI, and human.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashishcloud/agentpulse-pulse.git"
+  },
+  "homepage": "https://github.com/ashishcloud/agentpulse-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/ashishcloud/agentpulse-pulse/issues"
+  },
+  "exports": {
+    ".": "./src/core/index.js",
+    "./mcp": "./src/mcp/server.js"
+  },
+  "bin": {
+    "pulse-mcp": "./src/mcp/server.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "mcp": "node src/mcp/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agent",
+    "mcp",
+    "architecture",
+    "discipline",
+    "agentpulse",
+    "codex",
+    "cursor",
+    "claude-code"
+  ],
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@modelcontextprotocol/sdk": {
+      "optional": true
+    }
+  }
+}
