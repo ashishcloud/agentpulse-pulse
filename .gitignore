@@ -16,3 +16,5 @@ yarn-error.log*
 
 # Pulse engagement state (repo-local runtime; not part of the package source)
 .pulse/
+
+.cursor/
