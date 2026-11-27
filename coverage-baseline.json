@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28",
+  "tolerance": 0.1,
+  "total": {
+    "lines": 75.76,
+    "functions": 68.85,
+    "branches": 66.4,
+    "statements": 75.76
+  },
+  "files": {}
+}

@@ -5,6 +5,7 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.log
 
 # Editor / OS
 .vscode/
@@ -18,3 +19,11 @@ yarn-error.log*
 .pulse/
 
 .cursor/
+.coverage/
+.evidence/
+coverage/
+test-results/
+sbom/
+security/*.json
+!security/exceptions.json
+.agents/

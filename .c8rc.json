@@ -1,0 +1,35 @@
+{
+  "all": true,
+  "check-coverage": true,
+  "lines": 75.4,
+  "functions": 68.5,
+  "branches": 66.1,
+  "statements": 75.4,
+  "include": [
+    "src/**"
+  ],
+  "exclude": [
+    "**/*.test.*",
+    "**/*.pg.test.*",
+    "**/*.selftest.*",
+    "test/**",
+    "tests/**",
+    "testing/**",
+    "integration/**",
+    "pages/**",
+    "ui/**",
+    "lwc/**",
+    "components/**",
+    "mockup/**",
+    "client/**",
+    "seed/**",
+    "scripts/**"
+  ],
+  "reporter": [
+    "text-summary",
+    "lcov",
+    "cobertura",
+    "json-summary"
+  ],
+  "reports-dir": "coverage"
+}
