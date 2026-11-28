@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@agentpulselabs/eslint-config": "0.1.1",
-    "@agentpulselabs/test-kit": "0.1.0",
+    "@agentpulselabs/test-kit": "^0.1.1",
     "c8": "12.0.0",
     "eslint": "10.15.0",
     "nock": "14.0.17"
