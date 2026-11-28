@@ -3,10 +3,10 @@
   "updatedAt": "2026-11-28",
   "tolerance": 0.1,
   "total": {
-    "lines": 75.76,
-    "functions": 68.85,
-    "branches": 66.4,
-    "statements": 75.76
+    "lines": 91.03,
+    "functions": 93.18,
+    "branches": 78.22,
+    "statements": 91.03
   },
   "files": {}
 }

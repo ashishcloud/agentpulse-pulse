@@ -1,14 +1,15 @@
 {
   "all": true,
   "check-coverage": true,
-  "lines": 75.4,
-  "functions": 68.5,
-  "branches": 66.1,
-  "statements": 75.4,
+  "lines": 90.7,
+  "functions": 92.8,
+  "branches": 77.9,
+  "statements": 90.7,
   "include": [
     "src/**"
   ],
   "exclude": [
+    "**/*.d.ts",
     "**/*.test.*",
     "**/*.pg.test.*",
     "**/*.selftest.*",
